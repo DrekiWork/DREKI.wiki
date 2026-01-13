@@ -1,0 +1,1 @@
+The in-game manual, lore dump, and general information repository.

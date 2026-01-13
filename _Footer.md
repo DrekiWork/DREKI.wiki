@@ -1,1 +1,1 @@
-_This is a pre-alpha! Everything is up to change, and information may be scattered, inaccurate, outdated, or otherwise less than helpful! Please be patient._
+_This is a pre-alpha! Everything is up to change, and information may be scattered, inaccurate, outdated, or otherwise less than helpful! Please be patient, it - much like the game - will be improved._
